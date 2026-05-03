@@ -1,0 +1,5 @@
+outputs/models/*.pkl
+outputs/models/scaler.pkl
+__pycache__/
+*.pyc
+.vscode/
